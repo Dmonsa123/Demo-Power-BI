@@ -1,0 +1,21 @@
+﻿ID_Producto,Nombre_Producto,Categoria,Costo_Unitario
+PROD001,Producto Modelo A,Deportes,361.61
+PROD002,Producto Modelo B,Electrónica,431.67
+PROD003,Producto Modelo C,Electrónica,457.87
+PROD004,Producto Modelo D,Hogar,375.65
+PROD005,Producto Modelo E,Hogar,430.34
+PROD006,Producto Modelo F,Deportes,401.79
+PROD007,Producto Modelo G,Oficina,134.85
+PROD008,Producto Modelo H,Electrónica,473.46
+PROD009,Producto Modelo I,Hogar,33.28
+PROD010,Producto Modelo J,Electrónica,305.13
+PROD011,Producto Modelo K,Electrónica,347.93
+PROD012,Producto Modelo L,Electrónica,425.74
+PROD013,Producto Modelo M,Electrónica,217.03
+PROD014,Producto Modelo N,Deportes,140.28
+PROD015,Producto Modelo O,Deportes,115.46
+PROD016,Producto Modelo P,Deportes,309.44
+PROD017,Producto Modelo Q,Hogar,491.11
+PROD018,Producto Modelo R,Oficina,414.74
+PROD019,Producto Modelo S,Electrónica,226.55
+PROD020,Producto Modelo T,Oficina,144.4
